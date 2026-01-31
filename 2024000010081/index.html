@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Touhid Spicy World - Authentic Bangladeshi Food</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌶️</text></svg>">
+</head>
+<body class="light-mode">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-pepper-hot"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Touhid <span class="spicy">Spicy</span> <span class="world">World</span></h1>
+                    <p class="logo-tagline">Authentic Bangladeshi Taste</p>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+                <a href="#menu" class="nav-link"><i class="fas fa-utensils"></i> Menu</a>
+                <a href="#categories" class="nav-link"><i class="fas fa-list"></i> Categories</a>
+                <a href="order.html" class="nav-link cart-link">
+                    <i class="fas fa-shopping-bag"></i> Cart 
+                    <span class="cart-count">3</span>
+                </a>
+                
+                <div class="theme-toggle-container">
+                    <div class="theme-toggle">
+                        <i class="fas fa-sun"></i>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-switch">
+                            <span class="slider round"></span>
+                        </label>
+                        <i class="fas fa-moon"></i>
+                    </div>
+                </div>
+                
+                <button class="nav-cta">Order Now</button>
+            </div>
+            
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Advanced Parallax -->
+    <section class="hero-section parallax-section">
+        <div class="parallax-bg"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="hero-title">
+                    <span class="hero-line-1">Taste the</span>
+                    <span class="hero-line-2">Spicy<span class="highlight">World</span></span>
+                </h2>
+                <p class="hero-subtitle">Authentic Bangladeshi spicy dishes delivered hot & fresh to your doorstep</p>
+                
+                <!-- Advanced Search Bar -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <div class="search-icon-wrapper">
+                            <i class="fas fa-search search-icon"></i>
+                        </div>
+                        <input type="text" id="search-input" placeholder="Search for spicy food or restaurant...">
+                        <div class="search-actions">
+                            <button class="voice-search" title="Voice Search">
+                                <i class="fas fa-microphone"></i>
+                            </button>
+                            <button class="search-btn">
+                                <i class="fas fa-arrow-right"></i>
+                                <span>Search</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="search-hints">
+                        <span class="hint-title">Popular Searches:</span>
+                        <div class="hint-tags">
+                            <span class="hint-tag">Chicken Biryani</span>
+                            <span class="hint-tag">Beef Kala Bhuna</span>
+                            <span class="hint-tag">Spicy Pizza</span>
+                            <span class="hint-tag">Thai Soup</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>30min Delivery</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-pepper-hot"></i>
+                        <span>100% Spicy</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-star"></i>
+                        <span>4.9 Rating</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="floating-food">
+                    <img src="image/Spicy Chicken Pizza 2 .png" alt="Food" class="parallax-layer" data-speed="0.2">
+                    <div class="floating-badge">
+                        <i class="fas fa-fire"></i>
+                        Extra Spicy
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Animated Wave -->
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Category Filters -->
+    <section class="categories-section" id="categories">
+        <div class="section-header">
+            <h2 class="section-title">Explore Spicy Categories</h2>
+            <p class="section-subtitle">Discover your favorite spicy food from our authentic menu</p>
+        </div>
+        
+        <div class="categories-container">
+            <!-- Pizza -->
+            <div class="category-card" data-category="pizza">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-pizza-slice"></i>
+                    </div>
+                    <div class="category-badge">12 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Spicy Pizza</h3>
+                    <p>Italian & American style</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Drinks -->
+            <div class="category-card" data-category="drinks">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <div class="category-badge">8 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Drinks</h3>
+                    <p>Cold & refreshing</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Rice -->
+            <div class="category-card" data-category="rice">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-bowl-rice"></i>
+                    </div>
+                    <div class="category-badge">15 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Rice Dishes</h3>
+                    <p>Traditional & fried rice</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Chicken Items -->
+            <div class="category-card" data-category="chicken">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="category-badge">20 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Chicken Items</h3>
+                    <p>Spicy grilled & fried</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Beef/Mutton -->
+            <div class="category-card" data-category="beef">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <div class="category-badge">18 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Beef / Mutton</h3>
+                    <p>Premium spicy meat</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Fast Food -->
+            <div class="category-card" data-category="fast-food">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-hotdog"></i>
+                    </div>
+                    <div class="category-badge">14 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Fast Food</h3>
+                    <p>Burgers, fries & more</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Snacks -->
+            <div class="category-card" data-category="snacks">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="category-badge">10 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Snacks & Appetizers</h3>
+                    <p>Spicy starters</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Chinese/Thai -->
+            <div class="category-card" data-category="chinese">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-utensil-spoon"></i>
+                    </div>
+                    <div class="category-badge">16 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Chinese / Thai</h3>
+                    <p>Asian spicy dishes</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            
+            <!-- Desserts -->
+            <div class="category-card" data-category="desserts">
+                <div class="category-icon-wrapper">
+                    <div class="category-icon">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <div class="category-badge">12 Items</div>
+                </div>
+                <div class="category-info">
+                    <h3>Desserts</h3>
+                    <p>Sweets & treats</p>
+                </div>
+                <div class="category-hover">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Food Items -->
+    <section class="menu-section" id="menu">
+        <div class="section-header">
+            <h2 class="section-title">Featured Spicy Items</h2>
+            <p class="section-subtitle">Handpicked authentic Bangladeshi spicy dishes for you</p>
+        </div>
+        
+        <div class="category-filters">
+            <button class="filter-btn active" data-category="all">
+                <i class="fas fa-star"></i> All Items
+            </button>
+            <button class="filter-btn" data-category="pizza">
+                <i class="fas fa-pizza-slice"></i> Pizza
+            </button>
+            <button class="filter-btn" data-category="burger">
+                <i class="fas fa-hamburger"></i> Burger
+            </button>
+            <button class="filter-btn" data-category="biriyani">
+                <i class="fas fa-utensils"></i> Biriyani
+            </button>
+            <button class="filter-btn" data-category="desserts">
+                <i class="fas fa-ice-cream"></i> Desserts
+            </button>
+        </div>
+        
+        <div class="food-grid">
+            <!-- Pizza Items -->
+            <div class="food-card" data-category="pizza">
+                <div class="food-img">
+                    <img src="image/Spicy Chicken Pizza 2 .png" alt="Spicy Chicken Pizza">
+                    <div class="food-category-label">Spicy Pizza</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.8
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Spicy Chicken Pizza</h3>
+                    <p class="food-desc">Spicy chicken with jalapeños, extra cheese and our special spicy sauce on signature crust</p>
+                    <div class="food-price">
+                        <span class="price">৳ 550</span>
+                        <span class="old-price">৳ 620</span>
+                        <span class="discount">15% off</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card" data-category="pizza">
+                <div class="food-img">
+                    <img src="image/Extra Spicy Pepperoni Pizza.png" alt="Pepperoni Pizza">
+                    <div class="food-category-label">Pizza</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.7
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Extra Spicy Pepperoni Pizza</h3>
+                    <p class="food-desc">Extra spicy pepperoni slices with ghost pepper cheese and our special spicy sauce</p>
+                    <div class="food-price">
+                        <span class="price">৳ 650</span>
+                        <span class="old-price">৳ 700</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Burger Items -->
+            <div class="food-card" data-category="burger">
+                <div class="food-img">
+                    <img src="image/burger1.png" alt="Spicy Beef Burger">
+                    <div class="food-category-label">Burger</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.9
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Spicy Beef Burger</h3>
+                    <p class="food-desc">Juicy beef patty with ghost pepper sauce, jalapeños, cheese and special spicy mayo</p>
+                    <div class="food-price">
+                        <span class="price">৳ 380</span>
+                        <span class="old-price">৳ 450</span>
+                        <span class="discount">18% off</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card" data-category="burger">
+                <div class="food-img">
+                    <img src="image/burger2.png" alt="Chicken Burger">
+                    <div class="food-category-label">Burger</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.6
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Spicy Chicken Burger</h3>
+                    <p class="food-desc">Grilled chicken breast with spicy mayo, jalapeños, crispy bacon and ghost pepper sauce</p>
+                    <div class="food-price">
+                        <span class="price">৳ 320</span>
+                        <span class="old-price">৳ 350</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Biriyani Items -->
+            <div class="food-card" data-category="biriyani">
+                <div class="food-img">
+                    <img src="https://butteroverbae.com/wp-content/uploads/2020/03/tikka-biryani-27.jpg" alt="Chicken Biriyani">
+                    <div class="food-category-label">Biriyani</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.8
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Spicy Chicken Biriyani</h3>
+                    <p class="food-desc">Fragrant basmati rice cooked with tender chicken pieces and extra spicy traditional spices</p>
+                    <div class="food-price">
+                        <span class="price">৳ 450</span>
+                        <span class="old-price">৳ 500</span>
+                        <span class="discount">12% off</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card" data-category="biriyani">
+                <div class="food-img">
+                    <img src="image/Spicy Mutton Biriyani.png" alt="Mutton Biriyani">
+                    <div class="food-category-label">Biriyani</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.9
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Spicy Mutton Biriyani</h3>
+                    <p class="food-desc">Premium basmati rice with succulent mutton pieces and extra hot traditional spices</p>
+                    <div class="food-price">
+                        <span class="price">৳ 650</span>
+                        <span class="old-price">৳ 700</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Dessert Items -->
+            <div class="food-card" data-category="desserts">
+                <div class="food-img">
+                    <img src="image/Chili Chocolate Brownie.png"Chocolate Brownie">
+                    <div class="food-category-label">Dessert</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.7
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Chili Chocolate Brownie</h3>
+                    <p class="food-desc">Rich, fudgy chocolate brownie with chili flakes and dark chocolate sauce</p>
+                    <div class="food-price">
+                        <span class="price">৳ 220</span>
+                        <span class="old-price">৳ 250</span>
+                        <span class="discount">15% off</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card" data-category="desserts">
+                <div class="food-img">
+                    <img src="image/Chili Chocolate Brownie 2 .png" alt="Ice Cream Sundae">
+                    <div class="food-category-label">Dessert</div>
+                    <div class="food-rating">
+                        <i class="fas fa-star"></i> 4.8
+                    </div>
+                    <div class="food-zoom">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="food-info">
+                    <h3 class="food-name">Spicy Ice Cream Sundae</h3>
+                    <p class="food-desc">Vanilla ice cream with chili chocolate sauce, nuts, and a cherry on top</p>
+                    <div class="food-price">
+                        <span class="price">৳ 280</span>
+                        <span class="old-price">৳ 320</span>
+                    </div>
+                    <div class="food-actions">
+                        <button class="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="order.html" class="buy-now">
+                            <i class="fas fa-bolt"></i> Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="view-more">
+            <button class="view-more-btn">
+                <i class="fas fa-eye"></i> View More Items
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Special Offers Banner -->
+    <section class="offer-section parallax-section">
+        <div class="offer-content">
+            <div class="offer-text">
+                <h2 class="offer-title">Spicy Weekend Special</h2>
+                <p class="offer-subtitle">Get 40% off on all extra spicy items</p>
+                <div class="offer-timer">
+                    <div class="timer-box">
+                        <span class="timer-number" id="days">00</span>
+                        <span class="timer-label">Days</span>
+                    </div>
+                    <div class="timer-box">
+                        <span class="timer-number" id="hours">00</span>
+                        <span class="timer-label">Hours</span>
+                    </div>
+                    <div class="timer-box">
+                        <span class="timer-number" id="minutes">00</span>
+                        <span class="timer-label">Minutes</span>
+                    </div>
+                    <div class="timer-box">
+                        <span class="timer-number" id="seconds">00</span>
+                        <span class="timer-label">Seconds</span>
+                    </div>
+                </div>
+                <button class="offer-btn">
+                    <i class="fas fa-gift"></i> Claim Offer Now
+                </button>
+            </div>
+            <div class="offer-image">
+                <img src="https://images.unsplash.com/photo-1579113800032-c38bd7635818?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Special Offer">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-logo-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-pepper-hot"></i>
+                        <div>
+                            <h2>Touhid <span class="spicy">Spicy</span> <span class="world">World</span></h2>
+                            <p class="logo-tagline">Authentic Bangladeshi Taste</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">Delivering authentic, spicy, and delicious Bangladeshi meals. Experience the real taste of Bangladesh with our specially curated spicy dishes.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#menu"><i class="fas fa-chevron-right"></i> Menu</a></li>
+                            <li><a href="#categories"><i class="fas fa-chevron-right"></i> Categories</a></li>
+                            <li><a href="order.html"><i class="fas fa-chevron-right"></i> Cart</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Food Categories</h3>
+                        <ul>
+                            <li><a href="#" data-category="pizza"><i class="fas fa-utensils"></i> Spicy Pizza</a></li>
+                            <li><a href="#" data-category="burger"><i class="fas fa-hamburger"></i> Spicy Burger</a></li>
+                            <li><a href="#" data-category="biriyani"><i class="fas fa-bowl-rice"></i> Biriyani</a></li>
+                            <li><a href="#" data-category="desserts"><i class="fas fa-ice-cream"></i> Desserts</a></li>
+                            <li><a href="#" data-category="chicken"><i class="fas fa-drumstick-bite"></i> Chicken</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Contact Info</h3>
+                        <ul class="contact-info">
+                            <li><i class="fas fa-map-marker-alt"></i> Dhanmondi 27, Dhaka, Bangladesh</li>
+                            <li><i class="fas fa-phone"></i> +880 1616496566</li>
+                            <li><i class="fas fa-envelope"></i> 2024000010081@seu.edu.bd</li>
+                            <li><i class="fas fa-clock"></i> Open 24/7</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Touhid Spicy World. All rights reserved. | Designed with <i class="fas fa-heart"></i> for spicy food lovers</p>
+                    <div class="footer-payment">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-amazon-pay"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
